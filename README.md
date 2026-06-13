@@ -157,8 +157,6 @@ print(Venggadanaathan().motto())
 &nbsp;&nbsp;
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vengga&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top Languages"/>
 
-<br/><sub><i>📌 Stats cards load once GitHub indexes your account activity. If broken, they will fix themselves within 24–48 hours of your first push to the profile repo.</i></sub>
-
 </div>
 
 ---
