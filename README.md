@@ -33,7 +33,7 @@ class Venggadanaathan:
     def __init__(self):
         self.name       = "Venggadanaathan Salvam"
         self.alias      = "Vengga"
-        self.location   = "Semenyih, Selangor, Malaysia"
+        self.location   = "Selangor, Malaysia"
         self.degree     = "B.Sc.(Hons.) CS - Data Science @ MMU"
         self.cgpa       = 3.64
         self.deans_list = ["2430", "2510", "2530"]  # 3 consecutive
@@ -214,7 +214,7 @@ print(Venggadanaathan().motto())
 </details>
 
 <details>
-<summary><b>📚 Self-Employed — SPM Mathematics Tutor &nbsp;·&nbsp; Jun 2022 – Oct 2022 &nbsp;·&nbsp; Semenyih, Malaysia</b></summary>
+<summary><b>📚 Self-Employed — SPM Mathematics Tutor &nbsp;·&nbsp; Jun 2022 – Oct 2022 &nbsp;·&nbsp; Selangor, Malaysia</b></summary>
 
 <br/>
 
@@ -253,7 +253,7 @@ print(Venggadanaathan().motto())
 |:-------|:-----------|:-------|:------|
 | 🎓 **B.Sc. (Hons.) CS — Data Science** | Multimedia University (MMU), Cyberjaya | Oct 2023 – Oct 2026 | **CGPA 3.64 / 4.0** · Dean's List ×3 |
 | 🔬 **Foundation in Science** | Manipal International University | Oct 2022 – Oct 2023 | — |
-| 📚 **SPM — Pure Science Stream** | SMK Bandar Rinching, Semenyih | Jan 2017 – Mar 2022 | **11A** · PT3: 6A 4B |
+| 📚 **SPM — Pure Science Stream** | SMK Bandar Rinching | — | — |
 
 </div>
 
@@ -281,7 +281,7 @@ print(Venggadanaathan().motto())
 &nbsp;
 [![Gmail](https://img.shields.io/badge/Gmail-venggadanaathan2004-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venggadanaathan2004@gmail.com)
 &nbsp;
-[![Location](https://img.shields.io/badge/Malaysia-Semenyih%2C%20Selangor-38bdae?style=for-the-badge&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Semenyih,Selangor,Malaysia)
+[![Location](https://img.shields.io/badge/Malaysia-Selangor-38bdae?style=for-the-badge&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Selangor,Malaysia)
 
 </div>
 
